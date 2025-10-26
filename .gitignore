@@ -1,14 +1,28 @@
-# Build results
-bin/
-obj/
-TestResults/
-.vscode/
-.vs/
+# .NET
+[Bb]in/
+[Oo]bj/
 *.user
 *.suo
 *.userosscache
 *.sln.docstates
-*.local.json
-node_modules/
-wwwroot/build/
-ClientApp/node_modules/
+
+# EF Core Migrations designer cache
+*.Designer.cs
+*.ide
+
+# Node/React
+WebStore.Web/ClientApp/node_modules/
+WebStore.Web/ClientApp/build/
+
+# VS Code
+.vscode/
+
+# System
+Thumbs.db
+.DS_Store
+
+# Secrets – NIE commituj devowych ustawień z kluczami
+WebStore.Web/appsettings.Development.json
+
+# opcjonalnie logi
+*.log
